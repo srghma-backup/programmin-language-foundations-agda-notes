@@ -1,0 +1,7 @@
+{
+  "url": "https://github.com/nixos/nixpkgs-channels",
+  "rev": "135073a87b7e2c631739f4ffa016e1859b1a425e",
+  "date": "2020-05-29T08:08:31+02:00",
+  "sha256": "0s5kgyi7764r4zm51zy4isyc4zgn4fajwqwnrgm7s1xbs6zickv5",
+  "fetchSubmodules": false
+}
